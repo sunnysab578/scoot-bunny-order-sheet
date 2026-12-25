@@ -4,7 +4,7 @@
   "private": true,
   "description": "Hisab Pro Android ledger",
   "scripts": {
-    "build": "vite build && cp manifest.json sw.js icon.svg www/"
+    "build": "vite build --outDir www && cp manifest.json sw.js icon.svg www/"
   },
   "dependencies": {
     "@capacitor/android": "^7.4.3",
